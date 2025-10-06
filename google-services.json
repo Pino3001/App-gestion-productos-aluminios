@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553395128223",
+    "project_id": "aluminios-santarosa",
+    "storage_bucket": "aluminios-santarosa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553395128223:android:55cffa5c3bc8b4fb975faa",
+        "android_client_info": {
+          "package_name": "com.santarosa.aluminios"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_HOXclOF-c25wdUFDVTzt6WdA-wgvdTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
